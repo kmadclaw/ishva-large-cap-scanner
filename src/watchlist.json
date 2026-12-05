@@ -930,7 +930,7 @@
     "sector": "Technology",
     "country": "United States",
     "exchange": "S&P 500 constituent",
-    "marketCap": 150452630000,
+    "marketCap": 145516760000,
     "universeSource": "S&P 500",
     "nextEarningsDate": ""
   },
@@ -1221,17 +1221,6 @@
     "nextEarningsDate": ""
   },
   {
-    "symbol": "MDT",
-    "company": "Medtronic plc. Ordinary Shares",
-    "industry": "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
-    "sector": "Health Care",
-    "country": "United States",
-    "exchange": "S&P 500 constituent",
-    "marketCap": 118895866876,
-    "universeSource": "S&P 500",
-    "nextEarningsDate": ""
-  },
-  {
     "symbol": "NEM",
     "company": "Newmont Corporation",
     "industry": "Precious Metals",
@@ -1239,6 +1228,17 @@
     "country": "United States",
     "exchange": "S&P 500 constituent",
     "marketCap": 115208489746,
+    "universeSource": "S&P 500",
+    "nextEarningsDate": ""
+  },
+  {
+    "symbol": "MDT",
+    "company": "Medtronic plc. Ordinary Shares",
+    "industry": "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
+    "sector": "Health Care",
+    "country": "United States",
+    "exchange": "S&P 500 constituent",
+    "marketCap": 113993447783,
     "universeSource": "S&P 500",
     "nextEarningsDate": ""
   },
@@ -2756,7 +2756,7 @@
     "sector": "Technology",
     "country": "United States",
     "exchange": "NASDAQ",
-    "marketCap": 49732237717,
+    "marketCap": 49732640417,
     "universeSource": "NASDAQ > $10B",
     "nextEarningsDate": ""
   },
@@ -3190,6 +3190,17 @@
     "nextEarningsDate": ""
   },
   {
+    "symbol": "OKTA",
+    "company": "Okta Inc. Class A Common Stock",
+    "industry": "Computer Software: Prepackaged Software",
+    "sector": "Technology",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 40607565114,
+    "universeSource": "S&P 500 + NASDAQ",
+    "nextEarningsDate": ""
+  },
+  {
     "symbol": "WDAY",
     "company": "Workday Inc. Class A Common Stock",
     "industry": "EDP Services",
@@ -3197,17 +3208,6 @@
     "country": "United States",
     "exchange": "NASDAQ",
     "marketCap": 40586140000,
-    "universeSource": "S&P 500 + NASDAQ",
-    "nextEarningsDate": ""
-  },
-  {
-    "symbol": "OKTA",
-    "company": "Okta Inc. Class A Common Stock",
-    "industry": "Computer Software: Prepackaged Software",
-    "sector": "Technology",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 40574189180,
     "universeSource": "S&P 500 + NASDAQ",
     "nextEarningsDate": ""
   },
@@ -3960,17 +3960,6 @@
     "nextEarningsDate": ""
   },
   {
-    "symbol": "DG",
-    "company": "Dollar General Corporation Common Stock",
-    "industry": "Department/Specialty Retail Stores",
-    "sector": "Consumer Discretionary",
-    "country": "United States",
-    "exchange": "S&P 500 constituent",
-    "marketCap": 29568716822,
-    "universeSource": "S&P 500",
-    "nextEarningsDate": ""
-  },
-  {
     "symbol": "RYAAY",
     "company": "Ryanair Holdings plc American Depositary Shares",
     "industry": "Air Freight/Delivery Services",
@@ -4034,6 +4023,17 @@
     "exchange": "NASDAQ",
     "marketCap": 29292880500,
     "universeSource": "S&P 500 + NASDAQ",
+    "nextEarningsDate": ""
+  },
+  {
+    "symbol": "DG",
+    "company": "Dollar General Corporation Common Stock",
+    "industry": "Department/Specialty Retail Stores",
+    "sector": "Consumer Discretionary",
+    "country": "United States",
+    "exchange": "S&P 500 constituent",
+    "marketCap": 29270104758,
+    "universeSource": "S&P 500",
     "nextEarningsDate": ""
   },
   {
@@ -4213,17 +4213,6 @@
     "nextEarningsDate": ""
   },
   {
-    "symbol": "ULTA",
-    "company": "Ulta Beauty Inc. Common Stock",
-    "industry": "Other Specialty Stores",
-    "sector": "Consumer Discretionary",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 27207006372,
-    "universeSource": "S&P 500 + NASDAQ",
-    "nextEarningsDate": ""
-  },
-  {
     "symbol": "ECHO",
     "company": "EchoStar  Corporation Common Stock",
     "industry": "Telecommunications Equipment",
@@ -4298,6 +4287,17 @@
     "exchange": "S&P 500 constituent",
     "marketCap": 26780196620,
     "universeSource": "S&P 500",
+    "nextEarningsDate": ""
+  },
+  {
+    "symbol": "ULTA",
+    "company": "Ulta Beauty Inc. Common Stock",
+    "industry": "Other Specialty Stores",
+    "sector": "Consumer Discretionary",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 26716214742,
+    "universeSource": "S&P 500 + NASDAQ",
     "nextEarningsDate": ""
   },
   {
@@ -4917,6 +4917,17 @@
     "nextEarningsDate": ""
   },
   {
+    "symbol": "CRDO",
+    "company": "Credo Technology Group Holding Ltd Ordinary Shares",
+    "industry": "Semiconductors",
+    "sector": "Technology",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 21482738484,
+    "universeSource": "NASDAQ > $10B",
+    "nextEarningsDate": ""
+  },
+  {
     "symbol": "LPLA",
     "company": "LPL Financial Holdings Inc. Common Stock",
     "industry": "Investment Bankers/Brokers/Service",
@@ -4936,17 +4947,6 @@
     "exchange": "NASDAQ",
     "marketCap": 21435540124,
     "universeSource": "S&P 500 + NASDAQ",
-    "nextEarningsDate": ""
-  },
-  {
-    "symbol": "CRDO",
-    "company": "Credo Technology Group Holding Ltd Ordinary Shares",
-    "industry": "Semiconductors",
-    "sector": "Technology",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 21353217404,
-    "universeSource": "NASDAQ > $10B",
     "nextEarningsDate": ""
   },
   {
@@ -5819,6 +5819,17 @@
     "nextEarningsDate": ""
   },
   {
+    "symbol": "NTSK",
+    "company": "Netskope Inc. Class A Common Stock",
+    "industry": "Computer Software: Prepackaged Software",
+    "sector": "Technology",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 15425908669,
+    "universeSource": "NASDAQ > $10B",
+    "nextEarningsDate": ""
+  },
+  {
     "symbol": "AIZ",
     "company": "Assurant Inc. Common Stock",
     "industry": "Property-Casualty Insurers",
@@ -5849,17 +5860,6 @@
     "exchange": "NASDAQ",
     "marketCap": 15177850206,
     "universeSource": "S&P 500 + NASDAQ",
-    "nextEarningsDate": ""
-  },
-  {
-    "symbol": "NTSK",
-    "company": "Netskope Inc. Class A Common Stock",
-    "industry": "Computer Software: Prepackaged Software",
-    "sector": "Technology",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 15130004308,
-    "universeSource": "NASDAQ > $10B",
     "nextEarningsDate": ""
   },
   {
@@ -6424,17 +6424,6 @@
     "nextEarningsDate": ""
   },
   {
-    "symbol": "FIVE",
-    "company": "Five Below Inc. Common Stock",
-    "industry": "Department/Specialty Retail Stores",
-    "sector": "Consumer Discretionary",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 11781563490,
-    "universeSource": "NASDAQ > $10B",
-    "nextEarningsDate": ""
-  },
-  {
     "symbol": "UDR",
     "company": "UDR Inc. Common Stock",
     "industry": "Real Estate Investment Trusts",
@@ -6520,6 +6509,17 @@
     "exchange": "S&P 500 constituent",
     "marketCap": 11435902649,
     "universeSource": "S&P 500",
+    "nextEarningsDate": ""
+  },
+  {
+    "symbol": "FIVE",
+    "company": "Five Below Inc. Common Stock",
+    "industry": "Department/Specialty Retail Stores",
+    "sector": "Consumer Discretionary",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 11419186804,
+    "universeSource": "NASDAQ > $10B",
     "nextEarningsDate": ""
   },
   {
@@ -6705,7 +6705,7 @@
     "sector": "Consumer Staples",
     "country": "United States",
     "exchange": "S&P 500 constituent",
-    "marketCap": 10737344108,
+    "marketCap": 10737915985,
     "universeSource": "S&P 500",
     "nextEarningsDate": ""
   },
