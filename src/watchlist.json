@@ -50,7 +50,7 @@
     "sector": "Technology",
     "country": "United States",
     "exchange": "NASDAQ",
-    "marketCap": 3024791000000,
+    "marketCap": 3012240000000,
     "universeSource": "S&P 500 + NASDAQ",
     "nextEarningsDate": ""
   },
@@ -270,7 +270,7 @@
     "sector": "Consumer Discretionary",
     "country": "United States",
     "exchange": "NASDAQ",
-    "marketCap": 472907641253,
+    "marketCap": 473636171736,
     "universeSource": "S&P 500 + NASDAQ",
     "nextEarningsDate": ""
   },
@@ -3361,7 +3361,7 @@
     "sector": "Technology",
     "country": "United States",
     "exchange": "S&P 500 constituent",
-    "marketCap": 36361757629,
+    "marketCap": 36513207787,
     "universeSource": "S&P 500",
     "nextEarningsDate": ""
   },
@@ -3839,17 +3839,6 @@
     "nextEarningsDate": ""
   },
   {
-    "symbol": "CPRT",
-    "company": "Copart Inc. (DE) Common Stock",
-    "industry": "Retail-Auto Dealers and Gas Stations",
-    "sector": "Consumer Discretionary",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 29579250051,
-    "universeSource": "S&P 500 + NASDAQ",
-    "nextEarningsDate": ""
-  },
-  {
     "symbol": "DG",
     "company": "Dollar General Corporation Common Stock",
     "industry": "Department/Specialty Retail Stores",
@@ -4045,6 +4034,17 @@
     "exchange": "S&P 500 constituent",
     "marketCap": 27975451812,
     "universeSource": "S&P 500",
+    "nextEarningsDate": ""
+  },
+  {
+    "symbol": "CPRT",
+    "company": "Copart Inc. (DE) Common Stock",
+    "industry": "Retail-Auto Dealers and Gas Stations",
+    "sector": "Consumer Discretionary",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 27851339709,
+    "universeSource": "S&P 500 + NASDAQ",
     "nextEarningsDate": ""
   },
   {
@@ -4389,6 +4389,17 @@
     "nextEarningsDate": ""
   },
   {
+    "symbol": "CRWV",
+    "company": "CoreWeave Inc. Class A Common Stock",
+    "industry": "Computer Software: Prepackaged Software",
+    "sector": "Technology",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 24738113055,
+    "universeSource": "NASDAQ > $10B",
+    "nextEarningsDate": ""
+  },
+  {
     "symbol": "FLEX",
     "company": "Flex Ltd. Ordinary Shares",
     "industry": "Electrical Products",
@@ -4408,17 +4419,6 @@
     "exchange": "S&P 500 constituent",
     "marketCap": 24455638552,
     "universeSource": "S&P 500",
-    "nextEarningsDate": ""
-  },
-  {
-    "symbol": "CRWV",
-    "company": "CoreWeave Inc. Class A Common Stock",
-    "industry": "Computer Software: Prepackaged Software",
-    "sector": "Technology",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 24430603055,
-    "universeSource": "NASDAQ > $10B",
     "nextEarningsDate": ""
   },
   {
@@ -4587,17 +4587,6 @@
     "nextEarningsDate": ""
   },
   {
-    "symbol": "ARXS",
-    "company": "Arxis Inc. Class A Common Stock",
-    "industry": "Military/Government/Technical",
-    "sector": "Industrials",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 22470760636,
-    "universeSource": "NASDAQ > $10B",
-    "nextEarningsDate": ""
-  },
-  {
     "symbol": "BNTX",
     "company": "BioNTech SE American Depositary Share",
     "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
@@ -4605,6 +4594,17 @@
     "country": "Germany",
     "exchange": "NASDAQ",
     "marketCap": 22432549884,
+    "universeSource": "NASDAQ > $10B",
+    "nextEarningsDate": ""
+  },
+  {
+    "symbol": "ARXS",
+    "company": "Arxis Inc. Class A Common Stock",
+    "industry": "Military/Government/Technical",
+    "sector": "Industrials",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 22270106834,
     "universeSource": "NASDAQ > $10B",
     "nextEarningsDate": ""
   },
@@ -5588,6 +5588,17 @@
     "nextEarningsDate": ""
   },
   {
+    "symbol": "RIVN",
+    "company": "Rivian Automotive Inc. Class A Common Stock",
+    "industry": "Auto Manufacturing",
+    "sector": "Industrials",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 16297947329,
+    "universeSource": "NASDAQ > $10B",
+    "nextEarningsDate": ""
+  },
+  {
     "symbol": "LYB",
     "company": "LyondellBasell Industries NV Ordinary Shares Class A (Netherlands)",
     "industry": "Major Chemicals",
@@ -5607,17 +5618,6 @@
     "exchange": "NASDAQ",
     "marketCap": 16229246363,
     "universeSource": "S&P 500 + NASDAQ",
-    "nextEarningsDate": ""
-  },
-  {
-    "symbol": "RIVN",
-    "company": "Rivian Automotive Inc. Class A Common Stock",
-    "industry": "Auto Manufacturing",
-    "sector": "Industrials",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 16077589148,
-    "universeSource": "NASDAQ > $10B",
     "nextEarningsDate": ""
   },
   {
@@ -6072,6 +6072,17 @@
     "nextEarningsDate": ""
   },
   {
+    "symbol": "SAIL",
+    "company": "SailPoint Inc. Common Stock",
+    "industry": "Computer Software: Prepackaged Software",
+    "sector": "Technology",
+    "country": "United States",
+    "exchange": "NASDAQ",
+    "marketCap": 13453897042,
+    "universeSource": "NASDAQ > $10B",
+    "nextEarningsDate": ""
+  },
+  {
     "symbol": "TIGO",
     "company": "Millicom International Cellular S.A. Common Stock",
     "industry": "Telecommunications Equipment",
@@ -6102,17 +6113,6 @@
     "exchange": "S&P 500 constituent",
     "marketCap": 13362439197,
     "universeSource": "S&P 500",
-    "nextEarningsDate": ""
-  },
-  {
-    "symbol": "SAIL",
-    "company": "SailPoint Inc. Common Stock",
-    "industry": "Computer Software: Prepackaged Software",
-    "sector": "Technology",
-    "country": "United States",
-    "exchange": "NASDAQ",
-    "marketCap": 13350768538,
-    "universeSource": "NASDAQ > $10B",
     "nextEarningsDate": ""
   },
   {
